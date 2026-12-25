@@ -44,7 +44,7 @@ Example sessions, to show what each page looks like.
 - **Socket.IO** for the live updates.
 - **PostgreSQL** for storing everything, using plain SQL rather than an ORM.
 - **Docker and Docker Compose** to run it.
-- **GitHub Actions** to run the tests and take a weekly database backup.
+- **GitHub Actions** to run the tests.
 
 ### Hosted on
 
